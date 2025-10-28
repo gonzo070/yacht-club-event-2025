@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour start="node11" apprev="20995" hassounds="0" appversion="7.1.9">
+  <panorama id="node11">
+    <input height="2976" levelbias="0.400" leveltileurl="tiles/node11/cf_%c/l_%l/c_%x/tile_%y.jpg" width="2976" levelingroll="0" leveltilesize="510" overlap="1" levelbiashidpi="1.000" levelingpitch="0">
+      <level height="2976" preload="0" width="2976" predecode="0"/>
+      <level height="1488" preload="0" width="1488" predecode="0"/>
+      <level height="744" preload="0" width="744" predecode="0"/>
+      <level height="372" preload="1" width="372" predecode="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start pan="67.39" projection="4" tilt="-17.42" fov="126.58"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" tilt="-90" fov="86.17"/>
+      <max fovfisheye="360" pan="360" tilt="90" fovstereographic="330" fov="120" scaletofit="1"/>
+    </view>
+    <userdata copyright="" comment="" longitude="43.957861" datetime="30.08.2025 14:00" nodeid="node11" latitude="56.280056" description="" author="" customnodeid="" source="" info="" heading="0" tags="Exportpreview" title="1" altitude="68.60"/>
+    <hotspots height="20" wordwrap="1" width="180" smoothmovement="0">
+      <label height="20" bordercolor="0x000000" background="1" borderradius="1" backgroundalpha="1" width="180" textcolor="0x000000" border="1" borderalpha="1" wordwrap="1" backgroundcolor="0xffffff" enabled="1" textalpha="1"/>
+      <polystyle bordercolor="0x0000ff" handcursor="1" backgroundalpha="0.25098" backgroundcolor="0x0000ff" mode="0" borderalpha="1"/>
+      <hotspot pan="-283.75" target="" url="{node12}" description="" skinid="ht_node" tilt="-29.93" distance="9.22918" id="Point01" title="3"/>
+      <hotspot pan="-112.08" target="" url="{node1}" description="" skinid="ht_node" tilt="-4.1" distance="32.4803" id="Point02" title="2"/>
+      <hotspot pan="-327.08" target="" url="{node9}" description="" skinid="ht_node" tilt="-0.43" distance="51.4855" id="Point03" title="8"/>
+      <hotspot pan="-334.25" target="" url="{node8}" description="" skinid="ht_node" tilt="8.13" distance="83.6433" id="Point04" title="7"/>
+      <hotspot pan="-352.36" target="" url="{node7}" description="" skinid="ht_node" tilt="8.09" distance="78.1588" id="Point05" title="6"/>
+      <hotspot pan="-311.79" target="" url="{node5}" description="" skinid="ht_node" tilt="7.47" distance="68.0566" id="Point06" title="5"/>
+      <hotspot pan="-248.71" target="" url="{node3}" description="" skinid="ht_node" tilt="4.16" distance="35.0908" id="Point07" title="4"/>
+    </hotspots>
+    <media>
+      <lensflare color="0xffffff" alpha="80.000" pan="-306.900" tilt="35.870" blinding="50.000" id="Lensflare01" type="2"/>
+    </media>
+    <transition zoomafteroutfov="40" softedge="0" blendtime="1" type="mesh" zoomspeed="2" zoomoutpause="1" delay="none" zoomout="0" zoomfov="40" zoomin="7" blendcolor="0x000000" enabled="1" zoomafterinfov="140"/>
+    <flyintransition enabled="1" speed="1.00"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control simulatemass="1" dblclickfullscreen="0" contextvr="1" speedwheel="1" contextprojections="0" lockedkeyboardzoom="0" lockedkeyboard="0" hideabout="0" sensitivity="8" lockedmouse="0" zoomcentercursor="1" lockedwheel="0" rubberband="0" contextfullscreen="1" invertcontrol="1" invertwheel="0"/>
+  </panorama>
+  <panorama id="node1">
+    <input height="2976" levelbias="0.400" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" width="2976" levelingroll="0" leveltilesize="510" overlap="1" levelbiashidpi="1.000" levelingpitch="0">
+      <level height="2976" preload="0" width="2976" predecode="0"/>
+      <level height="1488" preload="0" width="1488" predecode="0"/>
+      <level height="744" preload="0" width="744" predecode="0"/>
+      <level height="372" preload="1" width="372" predecode="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start pan="164.34" projection="4" tilt="-1.64" fov="117.02"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" tilt="-90" fov="86.17"/>
+      <max fovfisheye="360" pan="360" tilt="90" fovstereographic="330" fov="120" scaletofit="1"/>
+    </view>
+    <userdata copyright="" comment="" longitude="43.958028" datetime="30.08.2025 14:11" nodeid="node1" latitude="56.280333" description="" author="" customnodeid="" source="" info="" heading="0" tags="Exportpreview" title="2" altitude="66.60"/>
+    <hotspots height="20" wordwrap="1" width="180" smoothmovement="0">
+      <label height="20" bordercolor="0x000000" background="1" borderradius="1" backgroundalpha="1" width="180" textcolor="0x000000" border="1" borderalpha="1" wordwrap="1" backgroundcolor="0xffffff" enabled="1" textalpha="1"/>
+      <polystyle bordercolor="0x0000ff" handcursor="1" backgroundalpha="0.25098" backgroundcolor="0x0000ff" mode="0" borderalpha="1"/>
+      <hotspot pan="-183.05" target="" url="{node12}" description="" skinid="ht_node" tilt="-15.05" distance="23.9084" id="Point01" title="3"/>
+      <hotspot pan="-183.93" target="" url="{node11}" description="" skinid="ht_node" tilt="4.68" distance="32.4803" id="Point02" title="1"/>
+    </hotspots>
+    <media>
+      <lensflare color="0xffffff" alpha="80.000" pan="-183.530" tilt="35.150" blinding="50.000" id="Lensflare01" type="2"/>
+    </media>
+    <transition zoomafteroutfov="40" softedge="0" blendtime="1" type="mesh" zoomspeed="2" zoomoutpause="1" delay="none" zoomout="0" zoomfov="40" zoomin="7" blendcolor="0x000000" enabled="1" zoomafterinfov="140"/>
+    <flyintransition enabled="1" speed="1.00"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control simulatemass="1" dblclickfullscreen="0" contextvr="1" speedwheel="1" contextprojections="0" lockedkeyboardzoom="0" lockedkeyboard="0" hideabout="0" sensitivity="8" lockedmouse="0" zoomcentercursor="1" lockedwheel="0" rubberband="0" contextfullscreen="1" invertcontrol="1" invertwheel="0"/>
+  </panorama>
+  <panorama id="node12">
+    <input height="2976" levelbias="0.400" leveltileurl="tiles/node12/cf_%c/l_%l/c_%x/tile_%y.jpg" width="2976" levelingroll="0" leveltilesize="510" overlap="1" levelbiashidpi="1.000" levelingpitch="0">
+      <level height="2976" preload="0" width="2976" predecode="0"/>
+      <level height="1488" preload="0" width="1488" predecode="0"/>
+      <level height="744" preload="0" width="744" predecode="0"/>
+      <level height="372" preload="1" width="372" predecode="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start pan="-146.511" projection="4" tilt="-0.646902" fov="100"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" tilt="-90" fov="86.17"/>
+      <max fovfisheye="360" pan="360" tilt="90" fovstereographic="330" fov="120" scaletofit="1"/>
+    </view>
+    <userdata copyright="" comment="" longitude="43.957861" datetime="30.08.2025 14:04" nodeid="node12" latitude="56.280139" description="" author="" customnodeid="" source="" info="" heading="0" tags="Exportpreview" title="3" altitude="66.20"/>
+    <hotspots height="20" wordwrap="1" width="180" smoothmovement="0">
+      <label height="20" bordercolor="0x000000" background="1" borderradius="1" backgroundalpha="1" width="180" textcolor="0x000000" border="1" borderalpha="1" wordwrap="1" backgroundcolor="0xffffff" enabled="1" textalpha="1"/>
+      <polystyle bordercolor="0x0000ff" handcursor="1" backgroundalpha="0.25098" backgroundcolor="0x0000ff" mode="0" borderalpha="1"/>
+      <hotspot pan="-281.76" target="" url="{node1}" description="" skinid="ht_node" tilt="8.83" distance="23.9084" id="Point01" title="2"/>
+      <hotspot pan="-132.2" target="" url="{node11}" description="" skinid="ht_node" tilt="27" distance="9.22918" id="Point02" title="1"/>
+      <hotspot pan="-129.4" target="" url="{node9}" description="" skinid="ht_node" tilt="2.67" distance="57.5024" id="Point03" title="8"/>
+      <hotspot pan="-146.39" target="" url="{node8}" description="" skinid="ht_node" tilt="10.51" distance="87.1464" id="Point04" title="7"/>
+      <hotspot pan="-172.33" target="" url="{node7}" description="" skinid="ht_node" tilt="10.3" distance="80.1489" id="Point05" title="6"/>
+      <hotspot pan="-117.64" target="" url="{node5}" description="" skinid="ht_node" tilt="7.6" distance="73.8909" id="Point06" title="5"/>
+      <hotspot pan="-55.99" target="" url="{node3}" description="" skinid="ht_node" tilt="6.18" distance="44.0976" id="Point07" title="4"/>
+    </hotspots>
+    <media>
+      <lensflare color="0xffffff" alpha="80.000" pan="-118.170" tilt="37.700" blinding="50.000" id="Lensflare01" type="2"/>
+    </media>
+    <transition zoomafteroutfov="40" softedge="0" blendtime="1" type="mesh" zoomspeed="2" zoomoutpause="1" delay="none" zoomout="0" zoomfov="40" zoomin="7" blendcolor="0x000000" enabled="1" zoomafterinfov="140"/>
+    <flyintransition enabled="1" speed="1.00"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control simulatemass="1" dblclickfullscreen="0" contextvr="1" speedwheel="1" contextprojections="0" lockedkeyboardzoom="0" lockedkeyboard="0" hideabout="0" sensitivity="8" lockedmouse="0" zoomcentercursor="1" lockedwheel="0" rubberband="0" contextfullscreen="1" invertcontrol="1" invertwheel="0"/>
+  </panorama>
+  <panorama id="node3">
+    <input height="2976" levelbias="0.400" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg" width="2976" levelingroll="0" leveltilesize="510" overlap="1" levelbiashidpi="1.000" levelingpitch="0">
+      <level height="2976" preload="0" width="2976" predecode="0"/>
+      <level height="1488" preload="0" width="1488" predecode="0"/>
+      <level height="744" preload="0" width="744" predecode="0"/>
+      <level height="372" preload="1" width="372" predecode="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start pan="0" projection="4" tilt="0" fov="100"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" tilt="-90" fov="86.17"/>
+      <max fovfisheye="360" pan="360" tilt="90" fovstereographic="330" fov="140" scaletofit="1"/>
+    </view>
+    <userdata copyright="" comment="" longitude="43.958000" datetime="30.08.2025 14:19" nodeid="node3" latitude="56.279750" description="" author="" customnodeid="" source="" info="" heading="0" tags="Exportpreview" title="4" altitude="67.60"/>
+    <hotspots height="20" wordwrap="1" width="180" smoothmovement="0">
+      <label height="20" bordercolor="0x000000" background="1" borderradius="1" backgroundalpha="1" width="180" textcolor="0x000000" border="1" borderalpha="1" wordwrap="1" backgroundcolor="0xffffff" enabled="1" textalpha="1"/>
+      <polystyle bordercolor="0x0000ff" handcursor="1" backgroundalpha="0.25098" backgroundcolor="0x0000ff" mode="0" borderalpha="1"/>
+      <hotspot pan="-17.45" target="" url="{node11}" description="" skinid="ht_node" tilt="-4.75" distance="35.0908" id="Point01" title="1"/>
+      <hotspot pan="-52.51" target="" url="{node1}" description="" skinid="ht_node" tilt="-4.22" distance="64.8497" id="Point02" title="2"/>
+      <hotspot pan="-7.27" target="" url="{node12}" description="" skinid="ht_node" tilt="-20.03" distance="44.0976" id="Point03" title="3"/>
+      <hotspot pan="-305.1" target="" url="{node5}" description="" skinid="ht_node" tilt="5.22" distance="63.7618" id="Point04" title="5"/>
+      <hotspot pan="-322.25" target="" url="{node9}" description="" skinid="ht_node" tilt="-2.66" distance="49.8505" id="Point05" title="8"/>
+    </hotspots>
+    <media>
+      <lensflare color="0xffffff" alpha="80.000" pan="-273.420" tilt="35.110" blinding="50.000" id="Lensflare01" type="2"/>
+    </media>
+    <transition zoomafteroutfov="40" softedge="0" blendtime="1" type="mesh" zoomspeed="2" zoomoutpause="1" delay="none" zoomout="0" zoomfov="40" zoomin="7" blendcolor="0x000000" enabled="1" zoomafterinfov="140"/>
+    <flyintransition enabled="1" speed="1.00"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control simulatemass="1" dblclickfullscreen="0" contextvr="1" speedwheel="1" contextprojections="0" lockedkeyboardzoom="0" lockedkeyboard="0" hideabout="0" sensitivity="8" lockedmouse="0" zoomcentercursor="1" lockedwheel="0" rubberband="0" contextfullscreen="1" invertcontrol="1" invertwheel="0"/>
+  </panorama>
+  <panorama id="node5">
+    <input height="2976" levelbias="0.400" leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg" width="2976" levelingroll="0" leveltilesize="510" overlap="1" levelbiashidpi="1.000" levelingpitch="0">
+      <level height="2976" preload="0" width="2976" predecode="0"/>
+      <level height="1488" preload="0" width="1488" predecode="0"/>
+      <level height="744" preload="0" width="744" predecode="0"/>
+      <level height="372" preload="1" width="372" predecode="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start pan="67.43" projection="4" tilt="-5.24" fov="100"/>
+      <flyin pan="0" projection="12" tilt="-90" fov="170"/>
+      <min pan="0" tilt="-90" fov="86.17"/>
+      <max fovfisheye="360" pan="360" tilt="90" fovstereographic="330" fov="120" scaletofit="1"/>
+    </view>
+    <userdata copyright="" comment="" longitude="43.956972" datetime="30.08.2025 14:27" nodeid="node5" latitude="56.279694" description="" author="" customnodeid="" source="" info="" heading="0" tags="Exportpreview" title="5" altitude="72.30"/>
+    <hotspots height="20" wordwrap="1" width="180" smoothmovement="0">
+      <label height="20" bordercolor="0x000000" background="1" borderradius="1" backgroundalpha="1" width="180" textcolor="0x000000" border="1" borderalpha="1" wordwrap="1" backgroundcolor="0xffffff" enabled="1" textalpha="1"/>
+      <polystyle bordercolor="0x0000ff" handcursor="1" backgroundalpha="0.25098" backgroundcolor="0x0000ff" mode="0" borderalpha="1"/>
+      <hotspot pan="-191.2" target="" url="{node7}" description="" skinid="ht_node" tilt="1.19" distance="35.6279" id="Point01" title="6"/>
+      <hotspot pan="-156.11" target="" url="{node8}" description="" skinid="ht_node" tilt="0.33" distance="27.0498" id="Point02" title="7"/>
+      <hotspot pan="-239.54" target="" url="{node9}" description="" skinid="ht_node" tilt="-31.67" distance="16.5842" id="Point03" title="8"/>
+      <hotspot pan="-308.02" target="" url="{node3}" description="" skinid="ht_node" tilt="-4.94" distance="63.7618" id="Point04" title="4"/>
+      <hotspot pan="-281.37" target="" url="{node11}" description="" skinid="ht_node" tilt="-5.15" distance="68.0566" id="Point05" title="1"/>
+      <hotspot pan="-268.65" target="" url="{node1}" description="" skinid="ht_node" tilt="-2.88" distance="96.4245" id="Point06" title="2"/>
+      <hotspot pan="-285.9" target="" url="{node12}" description="" skinid="ht_node" tilt="-11.07" distance="73.8909" id="Point07" title="3"/>
+    </hotspots>
+    <media>
+      <lensflare color="0xffffff" alpha="80.000" pan="-94.580" tilt="33.430" blinding="50.000" id="Lensflare01" type="2"/>
+    </media>
+    <transition zoomafteroutfov="40" softedge="0" blendtime="1" type="mesh" zoomspeed="2" zoomoutpause="1" delay="none" zoomout="0" zoomfov="40" zoomin="7" blendcolor="0x000000" enabled="1" zoomafterinfov="140"/>
+    <flyintransition enabled="1" speed="1.00"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control simulatemass="1" dblclickfullscreen="0" contextvr="1" speedwheel="1" contextprojections="0" lockedkeyboardzoom="0" lockedkeyboard="0" hideabout="0" sensitivity="8" lockedmouse="0" zoomcentercursor="1" lockedwheel="0" rubberband="0" contextfullscreen="1" invertcontrol="1" invertwheel="0"/>
+  </panorama>
+  <panorama id="node7">
+    <input height="2976" levelbias="0.400" leveltileurl="tiles/node7/cf_%c/l_%l/c_%x/tile_%y.jpg" width="2976" levelingroll="0" leveltilesize="510" overlap="1" levelbiashidpi="1.000" levelingpitch="0">
+      <level height="2976" preload="0" width="2976" predecode="0"/>
+      <level height="1488" preload="0" width="1488" predecode="0"/>
+      <level height="744" preload="0" width="744" predecode="0"/>
+      <level height="372" preload="1" width="372" predecode="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start pan="112.357" projection="4" tilt="4.95553" fov="100"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" tilt="-90" fov="86.17"/>
+      <max fovfisheye="360" pan="360" tilt="90" fovstereographic="330" fov="120" scaletofit="1"/>
+    </view>
+    <userdata copyright="" comment="" longitude="43.956611" datetime="30.08.2025 13:49" nodeid="node7" latitude="56.279944" description="" author="" customnodeid="" source="" info="" heading="0" tags="Exportpreview" title="6" altitude="75.20"/>
+    <hotspots height="20" wordwrap="1" width="180" smoothmovement="0">
+      <label height="20" bordercolor="0x000000" background="1" borderradius="1" backgroundalpha="1" width="180" textcolor="0x000000" border="1" borderalpha="1" wordwrap="1" backgroundcolor="0xffffff" enabled="1" textalpha="1"/>
+      <polystyle bordercolor="0x0000ff" handcursor="1" backgroundalpha="0.25098" backgroundcolor="0x0000ff" mode="0" borderalpha="1"/>
+      <hotspot pan="-269.31" target="" url="{node8}" description="" skinid="ht_node" tilt="0.24" distance="15.4419" id="Point01" title="7"/>
+    </hotspots>
+    <media>
+      <lensflare color="0xffffff" alpha="80.000" pan="-297.100" tilt="46.060" blinding="50.000" id="Lensflare01" type="2"/>
+    </media>
+    <transition zoomafteroutfov="40" softedge="0" blendtime="1" type="mesh" zoomspeed="2" zoomoutpause="1" delay="none" zoomout="0" zoomfov="40" zoomin="7" blendcolor="0x000000" enabled="1" zoomafterinfov="140"/>
+    <flyintransition enabled="1" speed="1.00"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control simulatemass="1" dblclickfullscreen="0" contextvr="1" speedwheel="1" contextprojections="0" lockedkeyboardzoom="0" lockedkeyboard="0" hideabout="0" sensitivity="8" lockedmouse="0" zoomcentercursor="1" lockedwheel="0" rubberband="0" contextfullscreen="1" invertcontrol="1" invertwheel="0"/>
+  </panorama>
+  <panorama id="node8">
+    <input height="2976" levelbias="0.400" leveltileurl="tiles/node8/cf_%c/l_%l/c_%x/tile_%y.jpg" width="2976" levelingroll="0" leveltilesize="510" overlap="1" levelbiashidpi="1.000" levelingpitch="0">
+      <level height="2976" preload="0" width="2976" predecode="0"/>
+      <level height="1488" preload="0" width="1488" predecode="0"/>
+      <level height="744" preload="0" width="744" predecode="0"/>
+      <level height="372" preload="1" width="372" predecode="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start pan="54.04" projection="4" tilt="12" fov="100"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" tilt="-90" fov="86.17"/>
+      <max fovfisheye="360" pan="360" tilt="90" fovstereographic="330" fov="120" scaletofit="1"/>
+    </view>
+    <userdata copyright="" comment="" longitude="43.956583" datetime="30.08.2025 13:52" nodeid="node8" latitude="56.279806" description="" author="" customnodeid="" source="" info="" heading="0" tags="Exportpreview" title="7" altitude="75.80"/>
+    <hotspots height="20" wordwrap="1" width="180" smoothmovement="0">
+      <label height="20" bordercolor="0x000000" background="1" borderradius="1" backgroundalpha="1" width="180" textcolor="0x000000" border="1" borderalpha="1" wordwrap="1" backgroundcolor="0xffffff" enabled="1" textalpha="1"/>
+      <polystyle bordercolor="0x0000ff" handcursor="1" backgroundalpha="0.25098" backgroundcolor="0x0000ff" mode="0" borderalpha="1"/>
+      <hotspot pan="-85.97" target="" url="{node7}" description="" skinid="ht_node" tilt="-0.94" distance="15.4419" id="Point01" title="6"/>
+      <hotspot pan="-158.02" target="" url="{node9}" description="" skinid="ht_node" tilt="-5.84" distance="37.8444" id="Point02" title="8"/>
+    </hotspots>
+    <media>
+      <lensflare color="0xffffff" alpha="80.000" pan="-292.970" tilt="41.190" blinding="50.000" id="Lensflare01" type="2"/>
+    </media>
+    <transition zoomafteroutfov="40" softedge="0" blendtime="1" type="mesh" zoomspeed="2" zoomoutpause="1" delay="none" zoomout="0" zoomfov="40" zoomin="7" blendcolor="0x000000" enabled="1" zoomafterinfov="140"/>
+    <flyintransition enabled="1" speed="1.00"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control simulatemass="1" dblclickfullscreen="0" contextvr="1" speedwheel="1" contextprojections="0" lockedkeyboardzoom="0" lockedkeyboard="0" hideabout="0" sensitivity="8" lockedmouse="0" zoomcentercursor="1" lockedwheel="0" rubberband="0" contextfullscreen="1" invertcontrol="1" invertwheel="0"/>
+  </panorama>
+  <panorama id="node9">
+    <input height="2976" levelbias="0.400" leveltileurl="tiles/node9/cf_%c/l_%l/c_%x/tile_%y.jpg" width="2976" levelingroll="0" leveltilesize="510" overlap="1" levelbiashidpi="1.000" levelingpitch="0">
+      <level height="2976" preload="0" width="2976" predecode="0"/>
+      <level height="1488" preload="0" width="1488" predecode="0"/>
+      <level height="744" preload="0" width="744" predecode="0"/>
+      <level height="372" preload="1" width="372" predecode="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start pan="0" projection="4" tilt="0" fov="100"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" tilt="-90" fov="86.17"/>
+      <max fovfisheye="360" pan="360" tilt="90" fovstereographic="330" fov="120" scaletofit="1"/>
+    </view>
+    <userdata copyright="" comment="" longitude="43.957194" datetime="30.08.2025 13:55" nodeid="node9" latitude="56.279778" description="" author="" customnodeid="" source="" info="" heading="0" tags="Exportpreview" title="8" altitude="70.60"/>
+    <hotspots height="20" wordwrap="1" width="180" smoothmovement="0">
+      <label height="20" bordercolor="0x000000" background="1" borderradius="1" backgroundalpha="1" width="180" textcolor="0x000000" border="1" borderalpha="1" wordwrap="1" backgroundcolor="0xffffff" enabled="1" textalpha="1"/>
+      <polystyle bordercolor="0x0000ff" handcursor="1" backgroundalpha="0.25098" backgroundcolor="0x0000ff" mode="0" borderalpha="1"/>
+      <hotspot pan="-22.79" target="" url="{node5}" description="" skinid="ht_node" tilt="25.91" distance="16.5842" id="Point01" title="5"/>
+      <hotspot pan="-95.47" target="" url="{node8}" description="" skinid="ht_node" tilt="13.27" distance="37.8444" id="Point02" title="7"/>
+      <hotspot pan="-224.05" target="" url="{node11}" description="" skinid="ht_node" tilt="2.09" distance="51.4855" id="Point03" title="1"/>
+      <hotspot pan="-258.63" target="" url="{node3}" description="" skinid="ht_node" tilt="3.81" distance="49.8505" id="Point04" title="4"/>
+    </hotspots>
+    <media>
+      <lensflare color="0xffffff" alpha="80.000" pan="-26.240" tilt="30.530" blinding="50.000" id="Lensflare01" type="2"/>
+    </media>
+    <transition zoomafteroutfov="40" softedge="0" blendtime="1" type="mesh" zoomspeed="2" zoomoutpause="1" delay="none" zoomout="0" zoomfov="40" zoomin="7" blendcolor="0x000000" enabled="1" zoomafterinfov="140"/>
+    <flyintransition enabled="1" speed="1.00"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control simulatemass="1" dblclickfullscreen="0" contextvr="1" speedwheel="1" contextprojections="0" lockedkeyboardzoom="0" lockedkeyboard="0" hideabout="0" sensitivity="8" lockedmouse="0" zoomcentercursor="1" lockedwheel="0" rubberband="0" contextfullscreen="1" invertcontrol="1" invertwheel="0"/>
+  </panorama>
+  <masternode>
+    <userdata copyright="" comment="" tags="" description="" title="1" author=""/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+  </masternode>
+</tour>
